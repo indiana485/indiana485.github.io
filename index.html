@@ -115,7 +115,8 @@ footer{background:var(--hero);color:#9fb3c8}
 .top{background:var(--hero);color:#fff;padding:12px max(5vw,16px)}.top .wrap{display:flex;align-items:baseline;gap:4px 12px;flex-wrap:wrap}
 .top a{color:#fff;font-weight:800;font-size:17px;text-decoration:none}.top span{color:#9fb3c8;font-size:13.5px}
 .top .wrap{position:relative;padding-right:112px}#langBtn{position:absolute;right:0;top:50%;transform:translateY(-50%);min-height:44px;padding:6px 16px;background:transparent;color:#fff;border-color:#7f97ae;font-size:15px}
-.hero{padding-block:clamp(36px,8vw,96px);min-height:min(66vh,620px)}.hero .lead{font-size:clamp(17px,2vw,20px);margin:0;max-width:44ch}
+.hero{padding-block:clamp(32px,5vw,64px)}
+#times{padding-top:clamp(28px,4vw,48px)}#timesT:not(.all) .x{display:none}#timesT b{font-size:17px}#timesT .n{white-space:normal}#timesT b{white-space:nowrap}#times .scroll{max-width:900px}#timesT .few{color:var(--mut)}@media(max-width:600px){#timesT{font-size:15px}#timesT th,#timesT td{padding:11px 8px}}.hero .lead{font-size:clamp(17px,2vw,20px);margin:0;max-width:44ch}
 .ask{display:flex;flex-wrap:wrap;gap:10px;align-items:end;margin-top:24px;max-width:620px;background:#fff;color:#122033;border-radius:18px;padding:18px 20px 20px}
 .ask label{margin:0;flex:1 1 240px;font-size:17px;font-weight:700}.ask input{margin-top:8px;min-height:54px;background:#fff;color:#122033;border:2px solid #b9c6d3;color-scheme:light}
 .ask button{flex:1 1 170px;min-height:54px;background:#0e6f6b;border-color:#0e6f6b;color:#fff;font-size:18px;font-weight:700}
@@ -383,6 +384,14 @@ footer{background:var(--hero);color:#9fb3c8}
 <label class="chk"><input type="checkbox" id="eEad" checked>I asked for a work permit (EAD)</label>
 <label class="chk"><input type="checkbox" id="eAp" checked>I asked for a travel permit (advance parole)</label>
 </div></details>
+</div></section>
+
+<!-- STEP TIMES: shown on the front page, under the question or under your own wait -->
+<section id="times" class="band"><div class="wrap">
+<h2>How long each step takes</h2>
+<p>Counted from the day USCIS got the form. These are dates people in Indiana told us.</p>
+<div class="scroll"><table id="timesT"></table></div>
+<button type="button" class="ghost" id="timesMore" aria-expanded="false" style="margin-top:14px">Show more numbers</button>
 </div></section>
 
 <!-- ADD -->
@@ -747,8 +756,11 @@ const rows=[['Fingerprints','You visit USCIS. They take your fingerprints and ph
 ['The answer','USCIS says yes or no.','24½ months or less<small class="off">USCIS says, for 8 out of 10 people</small>'],
 ['Green card','If the answer is yes, your card comes in the mail.','After a yes']];
 $('#ways').innerHTML=rows.map((x,i)=>`<li><span class="n" aria-hidden="true">${i+1}</span><h3>${x[0]}</h3><div class="t">${x[2]}</div><p>${x[1]}</p></li>`).join('');
+$('#timesT').innerHTML='<thead><tr><th>Step</th><th class="n">People who got there</th><th class="n x">Still waiting</th><th class="n x">Fast (1 in 4)</th><th class="n">Half got there in</th><th class="n x">Slow (3 in 4)</th></tr></thead><tbody>'+STEPS.map(([k,l,f])=>{const r=km(CASES,k,f),ok=r.ev>=5,q=p=>!ok?'—':r.q[p]!=null?dur(r.q[p]):'not yet';
+return`<tr><td>${l}</td><td class="n">${r.ev}</td><td class="n x">${r.pend}</td><td class="n x">${q(.25)}</td><td class="n">${!ok?'<span class="few">Not enough data</span>':r.q[.5]!=null?`<b>${dur(r.q[.5])}</b>`:'<span class="few">Not half yet</span>'}</td><td class="n x">${q(.75)}</td></tr>`}).join('')+'</tbody>';
 document.querySelectorAll('.nComp').forEach(e=>e.textContent=compiled().length);
 $('#routeNote').textContent=`We have ${CASES.length} cases so far.`}
+$('#timesMore').addEventListener('click',e=>{const on=$('#timesT').classList.toggle('all');e.target.setAttribute('aria-expanded',on);e.target.textContent=on?'Show fewer numbers':'Show more numbers'});
 $('#askForm').addEventListener('submit',e=>{e.preventDefault();const v=$('#askRec').value,d=dn(v),er=$('#askErr');const m=d==null?'Please pick a date first.':d>TODAY?'That day has not come yet. Please check the date.':'';er.hidden=!m;er.textContent=m;if(m){$('#askRec').focus();return}
 if(mine)whatIf=true;$('#eRec').value=v;$('#eRec').dispatchEvent(new Event('input'));$('#eRec').dispatchEvent(new Event('change'));if(location.hash==='#start'||!location.hash)history.replaceState(null,'','#start');location.hash='estimate';route();scrollTo(0,0)});
 function renderCommunity(){const cat=$('#fCat').value,chg=$('#fChg').value;const L=filt(cat,chg);
@@ -877,7 +889,7 @@ function rankOf(c){const rec=start(c);if(rec==null||dn(c.approved)!=null)return 
 
 /* ---------- Routing ---------- */
 const VIEWS=['start','more','words','now','community','research','estimate','add','codes','help','about'];
-function route(){const em=location.hash.match(/^#edit=([0-9a-f-]{36})\.([0-9a-f]{32,64})$/);if(em){saveEdit({id:em[1],token:em[2]});history.replaceState(null,'',location.pathname+'#add');setTimeout(loadMine,0)}const h=location.hash.slice(1);let v=VIEWS.includes(h)?h:'start';if(v==='start'||v==='estimate')v=mine||$('#eRec').value?'estimate':'start';if(v==='add')carry();for(const x of VIEWS)$('#v-'+x).hidden=x!==v;
+function route(){const em=location.hash.match(/^#edit=([0-9a-f-]{36})\.([0-9a-f]{32,64})$/);if(em){saveEdit({id:em[1],token:em[2]});history.replaceState(null,'',location.pathname+'#add');setTimeout(loadMine,0)}const h=location.hash.slice(1);let v=VIEWS.includes(h)?h:'start';if(v==='start'||v==='estimate')v=mine||$('#eRec').value?'estimate':'start';if(v==='add')carry();for(const x of VIEWS)$('#v-'+x).hidden=x!==v;$('#times').hidden=v!=='start'&&v!=='estimate';
 const tab=v==='estimate'?'start':['now','community','research','codes','about','words'].includes(v)?'more':v;document.querySelectorAll('#tabs a').forEach(a=>a.getAttribute('href')==='#'+tab?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
 requestAnimationFrame(()=>{drawQ();drawP();drawPd()})}
 addEventListener('hashchange',()=>{route();if(VIEWS.includes(location.hash.slice(1)))scrollTo(0,0)});route();CASES=compiled().slice();renderAll();quickMode();

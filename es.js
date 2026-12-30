@@ -587,5 +587,12 @@ window.ES={
 "USCIS got your form on @.":"USCIS recibió su formulario el @.",
 "Change my case or add dates":"Cambiar mi caso o agregar fechas",
 "[A]Next: add your case.[/A][B]Your date is already filled in. No name needed.":"[A]Ahora: agregue su caso.[/A][B]Su fecha ya está puesta. No pedimos su nombre.",
-"See all my steps":"Ver todos mis pasos"
+"See all my steps":"Ver todos mis pasos",
+"How long each step takes":"Cuánto tarda cada paso",
+"Counted from the day USCIS got the form. These are dates people in Indiana told us.":"Contamos desde el día en que USCIS recibió el formulario. Son fechas que nos dio gente de Indiana.",
+"Half got there in":"La mitad llegó en",
+"Not enough data":"Faltan datos",
+"Not half yet":"Aún no llega la mitad",
+"Show more numbers":"Ver más números",
+"Show fewer numbers":"Ver menos números"
 };
