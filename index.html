@@ -24,7 +24,7 @@
 {"@type":"WebPage","@id":"https://indiana485.github.io/#page","url":"https://indiana485.github.io/","name":"Indianapolis I-485 Timeline Tracker: Green Card Wait Times","isPartOf":{"@id":"https://indiana485.github.io/#site"},"about":"I-485 adjustment of status processing times at the USCIS Indianapolis Field Office","dateModified":"2026-12-30"},
 {"@type":"FAQPage","mainEntity":[
 {"@type":"Question","name":"How long does an I-485 take at the USCIS Indianapolis Field Office?","acceptedAnswer":{"@type":"Answer","text":"USCIS says 8 out of 10 people get an answer within 24.5 months, about 2 years (published Nov 20, 2026). Some people get it much sooner."}},
-{"@type":"Question","name":"How long is the wait for a green card interview in Indianapolis?","acceptedAnswer":{"@type":"Answer","text":"It is different for everyone. The list at the top of this page shows how long people in Indiana told us they waited. Many people who sent their form in 2026 are still waiting for an interview."}},
+{"@type":"Question","name":"How long is the wait for a green card interview in Indianapolis?","acceptedAnswer":{"@type":"Answer","text":"It is different for everyone. Type your date on this site and we show you what people in Indiana told us. Many people who sent their form in 2026 are still waiting for an interview."}},
 {"@type":"Question","name":"How long does the EAD and advance parole take with an Indianapolis I-485?","acceptedAnswer":{"@type":"Answer","text":"The EAD is the work permit. USCIS says it takes 12 to 16.5 months. Advance parole is the travel permit. USCIS says it takes 26.5 to 34 months (both as of Oct 19, 2026)."}}
 ]}
 ]}
@@ -114,11 +114,16 @@ footer{background:var(--hero);color:#9fb3c8}
 [hidden]{display:none!important}
 .top{background:var(--hero);color:#fff;padding:12px max(5vw,16px)}.top .wrap{display:flex;align-items:baseline;gap:4px 12px;flex-wrap:wrap}
 .top a{color:#fff;font-weight:800;font-size:17px;text-decoration:none}.top span{color:#9fb3c8;font-size:13.5px}
-.hero{padding-bottom:clamp(28px,4vw,56px)}.hero .lead{font-size:clamp(17px,2vw,20px);margin:0;max-width:44ch}
+.top .wrap{position:relative;padding-right:112px}#langBtn{position:absolute;right:0;top:50%;transform:translateY(-50%);min-height:44px;padding:6px 16px;background:transparent;color:#fff;border-color:#7f97ae;font-size:15px}
+.hero{padding-block:clamp(32px,5vw,64px)}
+#times{padding-top:clamp(28px,4vw,48px)}#timesT:not(.all) .x{display:none}#timesT b{font-size:17px}#timesT .n{white-space:normal}#timesT b{white-space:nowrap}#times .scroll{max-width:900px}#timesT .few{color:var(--mut)}@media(max-width:600px){#timesT{font-size:15px}#timesT th,#timesT td{padding:11px 8px}}.hero .lead{font-size:clamp(17px,2vw,20px);margin:0;max-width:44ch}
 .ask{display:flex;flex-wrap:wrap;gap:10px;align-items:end;margin-top:24px;max-width:620px;background:#fff;color:#122033;border-radius:18px;padding:18px 20px 20px}
 .ask label{margin:0;flex:1 1 240px;font-size:17px;font-weight:700}.ask input{margin-top:8px;min-height:54px;background:#fff;color:#122033;border:2px solid #b9c6d3;color-scheme:light}
 .ask button{flex:1 1 170px;min-height:54px;background:#0e6f6b;border-color:#0e6f6b;color:#fff;font-size:18px;font-weight:700}
 .ask p{flex-basis:100%;margin:0;color:#44546a!important;font-size:14px}.ask .err{color:#a8290f!important;font-weight:700;font-size:15px}
+.addBox{background:var(--card);border:2px solid var(--teal);border-radius:var(--r);padding:20px;margin:18px 0;display:flex;flex-wrap:wrap;gap:12px 20px;align-items:center;justify-content:space-between}.addBox p{margin:0;font-size:17px}
+.addBtn{display:inline-flex;align-items:center;justify-content:center;min-height:54px;padding:10px 28px;border-radius:99px;background:#0e6f6b;color:#fff;font-size:18px;font-weight:700;text-align:center;text-decoration:none}@media(max-width:600px){.addBtn{width:100%}.top span{display:none}}
+.have{font-size:17px;margin:0 0 6px}.have button{min-height:44px;padding:4px 16px;margin-top:6px}.have span{margin-right:10px}
 .ways{list-style:none;margin:20px 0 0;padding:0;display:grid;gap:12px;max-width:820px}
 .ways li{background:var(--card);border-radius:var(--r);box-shadow:var(--sh);padding:18px 20px;display:grid;grid-template-columns:40px minmax(0,1fr) auto;gap:4px 16px;align-items:center}
 .ways .n{grid-row:span 2;align-self:start;width:40px;height:40px;border-radius:50%;background:var(--ink);color:var(--bg);display:grid;place-items:center;font-weight:800;font-size:18px}
@@ -126,9 +131,6 @@ footer{background:var(--hero);color:#9fb3c8}
 .ways .t{grid-row:span 2;text-align:right;font-weight:800;font-size:21px;line-height:1.2;max-width:220px}.ways .t small{display:block;font-weight:600;font-size:13px;margin-top:4px}
 .ways .off{color:var(--teal)}.ways .com{color:var(--red)}
 @media(max-width:600px){.ways li{padding:16px;gap:4px 14px}.ways .t{grid-column:2;grid-row:auto;text-align:left;max-width:none;margin-top:6px}.ways .n{grid-row:span 3}}
-.pair{max-width:820px;background:var(--card);border-radius:var(--r);box-shadow:var(--sh);padding:20px;display:grid;gap:14px}
-.pair>div>span{display:flex;justify-content:space-between;gap:12px;font-size:16px;font-weight:600}.pair b{font-size:20px}
-.pair i{display:block;height:18px;border-radius:6px;margin-top:6px;min-width:6px}
 .go{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:14px;margin:18px 0}
 .go a{background:var(--card);border-radius:var(--r);box-shadow:var(--sh);padding:20px;text-decoration:none;color:var(--mut);font-size:16px;line-height:1.45;border:2px solid transparent}
 .go a:hover{border-color:var(--teal)}.go b{display:block;color:var(--ink);font-size:19px;margin-bottom:4px}.go b::after{content:" \2192";color:var(--teal)}
@@ -181,9 +183,9 @@ footer{background:var(--hero);color:#9fb3c8}
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head>
 <body>
-<div class="top"><div class="wrap"><a href="#start">Indiana I&#8209;485 Tracker</a><span>Green card waits at the Indianapolis office</span></div></div>
+<div class="top"><div class="wrap"><a href="#start">Indiana I&#8209;485 Tracker</a><span>Green card waits at the Indianapolis office</span><button type="button" id="langBtn" lang="es" translate="no">Español</button></div></div>
 <nav aria-label="Main"><div class="scroll" id="tabs">
-<a href="#start">Start</a><a href="#estimate">My wait</a><a href="#add">Add my case</a><a href="#help">Help</a><a href="#more">Numbers</a>
+<a href="#start">My wait</a><a href="#add">Add my case</a><a href="#help">Help</a><a href="#more">Numbers</a>
 </div></nav>
 <main>
 <!-- START -->
@@ -197,29 +199,6 @@ footer{background:var(--hero);color:#9fb3c8}
 <p id="askHint">Look at your first letter from USCIS. Find “Received Date”. This date stays on your device.</p>
 <p class="err" id="askErr" role="alert" hidden></p>
 </form>
-</div></div>
-<div class="band"><div class="wrap">
-<h2>The 5 steps</h2>
-<p>We count from the day USCIS got your form.</p>
-<ol class="ways" id="ways"></ol>
-<p class="sm mut">“About” means half of the people got there faster, and half are slower. <span id="routeNote"></span></p>
-
-<h2 style="margin-top:44px">Right now, the line is getting longer</h2>
-<p id="lineTxt"></p>
-<div class="pair" id="linePair"></div>
-<p class="sm mut">From USCIS, for all kinds of green card cases in Indianapolis. This is the newest report.</p>
-
-<h2 style="margin-top:44px">What do you want to do?</h2>
-<div class="go">
-<a href="#estimate"><b>See my wait</b>Type one date. Get a guess for your case.</a>
-<a href="#add"><b>Add my case</b>Takes 30 seconds. No name needed. It helps everyone guess better.</a>
-<a href="#help"><b>My case is late</b>See what you can do, one step at a time.</a>
-<a href="#words"><b>What does this word mean?</b>Biometrics, EAD, RFE and more, in plain words.</a>
-</div>
-<h3 id="faq">Questions people ask</h3>
-<details class="box"><summary>How long does an I-485 take at the USCIS Indianapolis Field Office?</summary><p>USCIS says 8 out of 10 people get an answer within 24.5 months, about 2 years (published Nov 20, 2026). Some people get it much sooner.</p></details>
-<details class="box"><summary>How long is the wait for a green card interview in Indianapolis?</summary><p>It is different for everyone. The list at the top of this page shows how long people in Indiana told us they waited. Many people who sent their form in 2026 are still waiting for an interview.</p></details>
-<details class="box"><summary>How long does the EAD and advance parole take with an Indianapolis I-485?</summary><p>The EAD is the work permit. USCIS says it takes 12 to 16.5 months. Advance parole is the travel permit. USCIS says it takes 26.5 to 34 months (both as of Oct 19, 2026).</p></details>
 </div></div></section>
 
 <!-- MORE -->
@@ -233,7 +212,12 @@ footer{background:var(--hero);color:#9fb3c8}
 <a href="#codes"><b>USCIS code reader</b>Turn codes like FTA0 into plain words.</a>
 <a href="#words"><b>What words mean</b>A short list of USCIS words.</a>
 <a href="#about"><b>Where this comes from</b>Our sources, and what we can't know.</a>
-</div></div></section>
+</div>
+<h2 style="margin-top:44px">The 5 steps</h2>
+<p>We count from the day USCIS got your form.</p>
+<ol class="ways" id="ways"></ol>
+<p class="sm mut">“About” means half of the people got there faster, and half are slower. <span id="routeNote"></span></p>
+</div></section>
 
 <!-- WORDS -->
 <section id="v-words" class="band" hidden><div class="wrap">
@@ -388,20 +372,26 @@ footer{background:var(--hero);color:#9fb3c8}
 
 <!-- ESTIMATE -->
 <section id="v-estimate" class="band" hidden><div class="wrap">
-<h2>How long will I wait?</h2>
-<p>Type one date. We will make a guess.</p>
-<div class="form">
-<label for="eRec" style="margin-top:0;font-size:17px">What day did USCIS get your form?</label><input type="date" id="eRec"><span class="hint">It says “Received Date” on your first letter from USCIS</span>
-<details class="more"><summary>Make my guess better <span class="opt">you can skip this</span></summary>
+<h2>My wait</h2>
+<div id="eSrc"></div>
+<div id="eOut" aria-live="polite"></div>
+<details class="box"><summary>Change my date or add details</summary>
+<div style="max-width:640px">
+<label for="eRec">What day did USCIS get your form?</label><input type="date" id="eRec">
 <label>What kind of case is it?<select id="eCat"></select></label>
 <label>What country were you born in?<select id="eChg"></select></label>
 <label>Priority date<input type="date" id="ePd"><span class="hint">Your place in the visa line. Skip it if you are the husband, wife, parent, or child under 21 of a U.S. citizen.</span></label>
 <label class="chk"><input type="checkbox" id="eEad" checked>I asked for a work permit (EAD)</label>
 <label class="chk"><input type="checkbox" id="eAp" checked>I asked for a travel permit (advance parole)</label>
-</details>
-</div>
-<div id="eOut" aria-live="polite"></div>
-<div id="eSrc"></div>
+</div></details>
+</div></section>
+
+<!-- STEP TIMES: shown on the front page, under the question or under your own wait -->
+<section id="times" class="band"><div class="wrap">
+<h2>How long each step takes</h2>
+<p>Counted from the day USCIS got the form. These are dates people in Indiana told us.</p>
+<div class="scroll"><table id="timesT"></table></div>
+<button type="button" class="ghost" id="timesMore" aria-expanded="false" style="margin-top:14px">Show more numbers</button>
 </div></section>
 
 <!-- ADD -->
@@ -410,15 +400,21 @@ footer{background:var(--hero);color:#9fb3c8}
 <p><b>Still waiting? You count too.</b> We never ask for your name or your case number.</p>
 <div id="addEst"></div>
 <form class="form quick" id="quickForm" autocomplete="off" novalidate>
-<label style="margin-top:0">1. What day did USCIS get your form?<input type="date" id="qRec"><span class="hint">It says “Received Date” on your first letter, or “We received your Form I-485” online</span></label>
-<label>2. What is the last thing that happened?<select id="qStep"><option value="">Nothing yet. They only got my form</option><option value="bio">They took my fingerprints (biometrics)</option><option value="rfe_date">They asked for more papers (RFE)</option><option value="rfe_resp">They got my extra papers (RFE response)</option><option value="active">It says “actively reviewing” or “processing”</option><option value="notice">They gave me an interview date</option><option value="interview">I had my interview</option><option value="approved">They said yes (approved)</option></select></label>
+<p class="have" id="qHave" hidden><span></span><button type="button" class="ghost" id="qChange">Change</button></p>
+<label style="margin-top:0" id="qRecL">What day did USCIS get your form?<input type="date" id="qRec"><span class="hint">It says “Received Date” on your first letter, or “We received your Form I-485” online</span></label>
+<label>What is the last thing that happened?<select id="qStep"><option value="">Nothing yet. They only got my form</option><option value="bio">They took my fingerprints (biometrics)</option><option value="rfe_date">They asked for more papers (RFE)</option><option value="rfe_resp">They got my extra papers (RFE response)</option><option value="active">It says “actively reviewing” or “processing”</option><option value="notice">They gave me an interview date</option><option value="interview">I had my interview</option><option value="approved">They said yes (approved)</option></select></label>
 <label id="qDateL" hidden><span id="qDateT">What day did that happen?</span><input type="date" id="qDate"></label>
-<label>3. Your ZIP code <span class="opt">you can skip this</span><input id="qZip" inputmode="numeric" maxlength="10" placeholder="46220" autocomplete="off"><span class="hint">Only to check you are in Indiana. We never save it.</span></label>
 <label class="chk attest"><input type="checkbox" id="qAttest">My case is at the Indianapolis office, and these are my own dates</label>
-<button type="submit" id="qBtn" style="margin-top:14px">Add my case</button>
+<button type="submit" id="qBtn" style="margin-top:14px">Add case, see estimate</button>
 <p class="status" id="qStatus" role="status"></p>
 </form>
-<details class="more" id="fullBox"><summary>I want to add every date <span class="opt">longer form</span></summary>
+<div id="linkBox" hidden class="form" style="margin-top:18px">
+<h3>Keep this secret link</h3>
+<p class="sm">Save it somewhere safe. You need it to change or delete your case on another phone or computer. Don't share it. Anyone who has it can change your case.</p>
+<pre id="editLink"></pre>
+<button type="button" id="copyBtn">Copy link</button> <span id="copyMsg" class="sm mut"></span>
+</div>
+<details class="more" id="fullBox"><summary><span id="fullT">I want to add every date</span> <span class="opt">longer form</span></summary>
 <div id="myProg"></div>
 <form class="form" id="caseForm" autocomplete="off" novalidate>
 <div class="ex"><b>Tip:</b> open your case in the USCIS app or at my.uscis.gov and copy the dates. You only need the <b>4 things marked *</b>. If something has not happened yet, leave it empty. You can come back later.
@@ -477,12 +473,6 @@ footer{background:var(--hero);color:#9fb3c8}
 <p class="status" id="formStatus" role="status"></p>
 </form>
 </details>
-<div id="linkBox" hidden class="form" style="margin-top:18px">
-<h3>Keep this secret link</h3>
-<p class="sm">Save it somewhere safe. You need it to change or delete your case on another phone or computer. Don't share it. Anyone who has it can change your case.</p>
-<pre id="editLink"></pre>
-<button type="button" id="copyBtn">Copy link</button> <span id="copyMsg" class="sm mut"></span>
-</div>
 <div style="position:absolute;left:-9999px" aria-hidden="true"><label>Leave empty<input id="hp" tabindex="-1" autocomplete="off"></label></div>
 <p class="sm mut" style="margin-top:24px">Everyone can see the dates you add, but not who you are. We save only the dates and choices above. We never save your ZIP, name, A-number, full receipt number, or email. The site owner can hide spam or cases that are clearly wrong.</p>
 </div></section>
@@ -531,6 +521,11 @@ footer{background:var(--hero);color:#9fb3c8}
 <li><h3>6. Go to court (mandamus lawsuit)</h3><p><b>When:</b> Last choice. Only if your case is very, very late and you tried every step above.</p><p><b>What happens:</b> You ask a judge to make USCIS give an answer. It often makes USCIS act, but it costs money, and the answer can be no. Talk to an immigration lawyer first.</p><p><b>How:</b> Find a lawyer with the <a href="https://www.ailalawyer.com/">AILA lawyer search</a>.</p></li>
 </ol>
 <div class="note" style="margin-top:18px"><b>Don't do this:</b><ul style="margin:6px 0"><li>Don't call again and again.</li><li>Don't send the same request many times.</li><li>Don't ask many members of Congress at once.</li><li>Don't pay anyone who promises a faster answer.</li></ul>If it is not your turn in the visa line yet, no request can get you a yes. <a href="#now">Check the visa line</a>.</div>
+<h2 style="margin-top:44px">Questions people ask</h2>
+<div class="go"><a href="#words"><b>What does this word mean?</b>Biometrics, EAD, RFE and more, in plain words.</a></div>
+<details class="box"><summary>How long does an I-485 take at the USCIS Indianapolis Field Office?</summary><p>USCIS says 8 out of 10 people get an answer within 24.5 months, about 2 years (published Nov 20, 2026). Some people get it much sooner.</p></details>
+<details class="box"><summary>How long is the wait for a green card interview in Indianapolis?</summary><p>It is different for everyone. Type your date on this site and we show you what people in Indiana told us. Many people who sent their form in 2026 are still waiting for an interview.</p></details>
+<details class="box"><summary>How long does the EAD and advance parole take with an Indianapolis I-485?</summary><p>The EAD is the work permit. USCIS says it takes 12 to 16.5 months. Advance parole is the travel permit. USCIS says it takes 26.5 to 34 months (both as of Oct 19, 2026).</p></details>
 <p class="sm mut">This is not legal advice. Sources: USCIS expedite guidance and processing times; DHS CIS Ombudsman case-inquiry tip sheet; Aug 27, 2026 congressional letter to USCIS.</p>
 </div></section>
 <!-- ABOUT -->
@@ -761,13 +756,13 @@ const rows=[['Fingerprints','You visit USCIS. They take your fingerprints and ph
 ['The answer','USCIS says yes or no.','24½ months or less<small class="off">USCIS says, for 8 out of 10 people</small>'],
 ['Green card','If the answer is yes, your card comes in the mail.','After a yes']];
 $('#ways').innerHTML=rows.map((x,i)=>`<li><span class="n" aria-hidden="true">${i+1}</span><h3>${x[0]}</h3><div class="t">${x[2]}</div><p>${x[1]}</p></li>`).join('');
-const q=Q[Q.length-1],f=n=>n.toLocaleString('en-US');
-$('#lineTxt').innerHTML=`<b>${f(q[4])} cases</b> are waiting in Indianapolis. More new cases come in than get an answer.`;
-$('#linePair').innerHTML=[['New cases, April to June 2026',q[1],'var(--mut)'],['Approved, April to June 2026',q[2],'var(--teal)']].map(([t,v,c])=>`<div><span>${t}<b>${f(v)}</b></span><i style="background:${c};width:${100*v/q[1]}%"></i></div>`).join('');
+$('#timesT').innerHTML='<thead><tr><th>Step</th><th class="n">People who got there</th><th class="n x">Still waiting</th><th class="n x">Fast (1 in 4)</th><th class="n">Half got there in</th><th class="n x">Slow (3 in 4)</th></tr></thead><tbody>'+STEPS.map(([k,l,f])=>{const r=km(CASES,k,f),ok=r.ev>=5,q=p=>!ok?'—':r.q[p]!=null?dur(r.q[p]):'not yet';
+return`<tr><td>${l}</td><td class="n">${r.ev}</td><td class="n x">${r.pend}</td><td class="n x">${q(.25)}</td><td class="n">${!ok?'<span class="few">Not enough data</span>':r.q[.5]!=null?`<b>${dur(r.q[.5])}</b>`:'<span class="few">Not half yet</span>'}</td><td class="n x">${q(.75)}</td></tr>`}).join('')+'</tbody>';
 document.querySelectorAll('.nComp').forEach(e=>e.textContent=compiled().length);
 $('#routeNote').textContent=`We have ${CASES.length} cases so far.`}
+$('#timesMore').addEventListener('click',e=>{const on=$('#timesT').classList.toggle('all');e.target.setAttribute('aria-expanded',on);e.target.textContent=on?'Show fewer numbers':'Show more numbers'});
 $('#askForm').addEventListener('submit',e=>{e.preventDefault();const v=$('#askRec').value,d=dn(v),er=$('#askErr');const m=d==null?'Please pick a date first.':d>TODAY?'That day has not come yet. Please check the date.':'';er.hidden=!m;er.textContent=m;if(m){$('#askRec').focus();return}
-if(mine)whatIf=true;$('#eRec').value=v;$('#eRec').dispatchEvent(new Event('input'));$('#eRec').dispatchEvent(new Event('change'));location.hash='estimate'});
+if(mine)whatIf=true;$('#eRec').value=v;$('#eRec').dispatchEvent(new Event('input'));$('#eRec').dispatchEvent(new Event('change'));if(location.hash==='#start'||!location.hash)history.replaceState(null,'','#start');location.hash='estimate';route();scrollTo(0,0)});
 function renderCommunity(){const cat=$('#fCat').value,chg=$('#fChg').value;const L=filt(cat,chg);
 $('#comEmpty').hidden=L.length>0;$('#comEmpty').textContent=CASES.length?'No cases like that yet.':'No cases yet. Be the first to add yours.';
 const cnt=k=>L.filter(c=>dn(c[k])!=null).length;
@@ -794,9 +789,9 @@ const pdObs=new ResizeObserver(drawPd);pdObs.observe($('#pdSvg'));
 /* ---------- Personal estimate + place in line ---------- */
 let whatIf=false;
 function vbNote(cat,chg,pd){if(cat&&VB.fad[cat]){const ci=VBCOL.indexOf(chg),f=VB.fad[cat][ci];const fd=vbDay(f);
-return{blocked:pd!=null&&pd>=fd,html:`<div class="note"><b>Is it your turn in the visa line?</b> (December 2026)<br>`+(pd==null?'Add your priority date above and we will check.':pd<fd?`<b>Yes.</b> Your date is before ${f==='C'?'the limit (there is no line right now)':vbTxt(f)}.`:`<b>Not yet.</b> They are at ${vbTxt(f)}. Your date is ${ds(pd)}. USCIS can't say yes until the line reaches you. That can take months or years.`)+'</div>'}}
+return{blocked:pd!=null&&pd>=fd,html:`<div class="note"><b>Is it your turn in the visa line?</b> (December 2026)<br>`+(pd==null?'Add your priority date below and we will check.':pd<fd?`<b>Yes.</b> Your date is before ${f==='C'?'the limit (there is no line right now)':vbTxt(f)}.`:`<b>Not yet.</b> They are at ${vbTxt(f)}. Your date is ${ds(pd)}. USCIS can't say yes until the line reaches you. That can take months or years.`)+'</div>'}}
 if(cat==='IR')return{blocked:false,html:''};return{blocked:false,html:''}}
-function poolFor(cat){let L=filt(cat,''),scope=cat?'cases like yours ('+catName(cat)+')':'all kinds of cases';if(cat&&L.filter(c=>dn(c.approved)!=null||dn(c.notice)!=null).length<10){L=CASES;scope='all kinds of cases, because we have too few like yours'}return{L,scope}}
+function poolFor(cat){let L=filt(cat,''),scope=cat?'cases like yours':'all kinds of cases';if(cat&&L.filter(c=>dn(c.approved)!=null||dn(c.notice)!=null).length<10){L=CASES;scope='all kinds of cases, because we have too few like yours'}return{L,scope}}
 /* Official context: USCIS pending count (Jun 30 2026) and recent receipts/decisions per day from the quarterly reports. */
 const QDAY=91.3,P0=12853;
 const RECV=Q.slice(-4).reduce((a,q)=>a+q[1],0)/4/QDAY;
@@ -817,10 +812,10 @@ const w=TODAY-rec,p=[];const iv=dn(c.interview),nt=dn(c.notice);
 if(iv!=null)p.push(iv>TODAY?`<b>Interview:</b> yours is on ${ds(iv)}.`:`<b>Interview:</b> done on ${ds(iv)}.`);
 else if(nt!=null)p.push('<b>Interview:</b> USCIS gave you a date. Check your letter.');
 else if(!c.waived){const r=km(L,'interview');const m=r.ev>=5?r.q[.5]:null;if(m!=null)p.push(rec+m>TODAY?`<b>Interview:</b> maybe around ${mo(rec+m)}. Half of the people wait longer than that.`:`<b>Interview:</b> about half of the people have one by now. Don't have a date yet? The other half are waiting too.`);else p.push('<b>Interview:</b> we don\'t have enough cases to guess yet.')}
-if(vb.blocked)p.push('<b>The answer:</b> USCIS can\'t say yes until it is your turn in the visa line. See below.');
+if(vb.blocked)p.push('<b>The answer:</b> USCIS can\'t say yes until it is your turn in the visa line. ');
 else p.push(rec+745>TODAY?`<b>The answer:</b> USCIS says 8 out of 10 people have one by ${mo(rec+745)}.`:`<b>The answer:</b> 8 out of 10 people have one in 24.5 months. You have waited longer. <a href="#help">See what you can do</a>.`);
 return`<div class="sum"><b class="w">You have waited ${w<60?(w===1?'1 day':w+' days'):about(w).toLowerCase()}.</b>${p.map(x=>`<p>${x}</p>`).join('')}<p style="opacity:.8;font-size:14px">This is a guess, not a promise.</p></div>`}
-function personalHtml(c,heading){const rec=start(c);if(rec==null)return'';if(rec>TODAY)return'<p class="note">That day has not come yet. Please check the date.</p>';const gm=!STEPS.some(s=>dn(c[s[0]])!=null);const{L,scope}=poolFor(c.cat);const vb=vbNote(c.cat,c.chg||'ROW',dn(c.pd));
+function personalHtml(c,saved){const rec=start(c);if(rec==null)return'';if(rec>TODAY)return'<p class="note">That day has not come yet. Please check the date.</p>';const gm=!STEPS.some(s=>dn(c[s[0]])!=null);const{L,scope}=poolFor(c.cat);const vb=vbNote(c.cat,c.chg||'ROW',dn(c.pd));
 const rows=STEPS.map(s=>{const[k,lbl,f]=s;const d=dn(c[k]);if(d!=null&&d>TODAY)return`<tr><td>${lbl}</td><td><span class="tag warn">Set for</span> ${ds(d)}</td><td class="n">${dur(d-rec)}</td><td class="n">—</td></tr>`;if(d!=null)return`<tr><td>${lbl}</td><td><span class="tag off">Done</span> ${ds(d)}</td><td class="n">${dur(d-rec)}</td><td class="n">—</td></tr>`;
 if(f&&c[f]===false)return`<tr><td>${lbl}</td><td class="mut">You didn't ask for this</td><td class="n">—</td><td class="n">—</td></tr>`;
 if((k==='notice'||k==='interview')&&c.waived)return`<tr><td>${lbl}</td><td class="mut">Not needed (waived)</td><td class="n">—</td><td class="n">—</td></tr>`;
@@ -830,17 +825,19 @@ if(vb.blocked&&(k==='approved'||k==='card'))est+='<br><span class="tag warn">Mus
 return`<tr><td>${lbl}</td><td>${est}</td><td class="n">${m!=null?dur(m):'—'}</td><td class="n">${r.ev}</td></tr>`});
 const rf=[['rfe_date','Asked for more papers (RFE)'],['rfe_resp','Got my extra papers']].filter(x=>dn(c[x[0]])!=null).map(x=>`<tr><td>${x[1]}</td><td><span class="tag off">Done</span> ${ds(dn(c[x[0]]))}</td><td class="n">${dur(dn(c[x[0]])-rec)}</td><td class="n">—</td></tr>`);rows.splice(2,0,...rf);
 if(dn(c.approved)==null)rows.push(`<tr><td><b>An answer</b> <span class="tag off">USCIS says</span></td><td>8 out of 10 people by ${ds(rec+745)}</td><td class="n">24.5 months</td><td class="n">—</td></tr>`);
-return`${heading||''}${sumHtml(c,rec,L,vb,gm)}${vb.html}${caseProg(c,'My steps',L,gm)}
-<details class="box"><summary>Show every step and date</summary><div class="scroll"><table class="stack"><caption class="sm mut" style="caption-side:bottom;text-align:left;padding-top:6px">This guess uses ${esc(scope)}. Two dates mean the middle half of people got there between them. Not legal advice.</caption><thead><tr><th>Step</th><th>Your date, or our guess</th><th class="n">Usual wait</th><th class="n">People</th></tr></thead><tbody>${rows.join('')}</tbody></table></div></details>${lineHtml(c)}`}
+return`${sumHtml(c,rec,L,vb,gm)}${vb.html}${saved?'':'<div class="addBox"><p><b>Next: add your case.</b><br>Your date is already filled in. No name needed.</p><a class="addBtn" href="#add">Add my case</a></div>'}${caseProg(c,'My steps',L,gm)}
+<details class="box"><summary>Show every step and date</summary><div class="scroll"><table class="stack"><caption class="sm mut" style="caption-side:bottom;text-align:left;padding-top:6px">This guess uses <span>${esc(scope)}</span>. Two dates mean the middle half of people got there between them. Not legal advice.</caption><thead><tr><th>Step</th><th>Your date, or our guess</th><th class="n">Usual wait</th><th class="n">People</th></tr></thead><tbody>${rows.join('')}</tbody></table></div></details>${saved?lineHtml(c):''}`}
 function estFields(){return{cat:$('#eCat').value,chg:$('#eChg').value||'ROW',receipt:$('#eRec').value,pd:$('#ePd').value,eadF:$('#eEad').checked,apF:$('#eAp').checked}}
 function syncEst(){if(!mine||whatIf)return;$('#eCat').value=mine.cat;$('#eChg').value=mine.chg;$('#eRec').value=mine.receipt||'';$('#ePd').value=mine.pd||'';$('#eEad').checked=mine.eadF!==false;$('#eAp').checked=mine.apF!==false;renderEstimate();renderAddEst()}
 function renderEstimate(){const useMine=mine&&!whatIf;const c=useMine?mine:estFields();
-$('#eSrc').innerHTML=useMine?`<div class="note" style="margin-top:14px"><b>This is your saved case.</b> Something new happened? <a href="#add">Change my case</a>.</div>`:mine?`<div class="note" style="margin-top:14px">You are trying a different date. Your saved case did not change. <button type="button" class="ghost" id="backMine" style="min-height:44px;padding:4px 16px;margin-left:6px">Back to my saved case</button></div>`:`<p class="sm mut" style="margin-top:18px">Added your case before? Open your secret link here and we will use your saved dates. New here? <a href="#add">Add your case</a> so others can guess better too.</p>`;
+$('#eSrc').innerHTML=useMine?`<div class="note" style="margin-top:14px"><b>This is your saved case.</b> Something new happened? <a href="#add">Change my case</a>.</div>`:mine?`<div class="note" style="margin-top:14px">You are trying a different date. Your saved case did not change. <button type="button" class="ghost" id="backMine" style="min-height:44px;padding:4px 16px;margin-left:6px">Back to my saved case</button></div>`:'';
 const bm=$('#backMine');if(bm)bm.addEventListener('click',()=>{whatIf=false;syncEst()});
-$('#eOut').innerHTML=start(c)!=null?personalHtml(c):''}
+$('#eOut').innerHTML=start(c)!=null?personalHtml(c,!!mine):''}
 function renderAddEst(){const el=$('#addEst');if(!mine||start(mine)==null){el.innerHTML='';return}const r=rankOf(mine);
-el.innerHTML=(r?`<div class="rank"><b>Your case is saved. Thank you!</b><span>You are number ${r.pos} of ${r.total} people on this site who are still waiting. This is not your real place in the USCIS line.</span></div>`:'<div class="rank"><b>Congratulations!</b><span>Your dates help everyone who is still waiting.</span></div>')+'<div class="form" style="margin-top:0">'+personalHtml(mine,'<h3>My wait</h3><p class="sm mut">Want a better guess? Add more dates in the longer form below.</p>')+'</div>'}
+el.innerHTML=(r?`<div class="rank"><b>Your case is saved. Thank you!</b><span>You are number ${r.pos} of ${r.total} people on this site who are still waiting. This is not your real place in the USCIS line.</span></div>`:'<div class="rank"><b>Congratulations!</b><span>Your dates help everyone who is still waiting.</span></div>')+addSum()}
+function addSum(){const rec=start(mine);if(rec>TODAY)return'';const{L}=poolFor(mine.cat);return sumHtml(mine,rec,L,vbNote(mine.cat,mine.chg||'ROW',dn(mine.pd)),false)+'<p><a class="addBtn" href="#start">See all my steps</a></p>'}
 ['#eCat','#eChg','#eRec','#ePd','#eEad','#eAp'].forEach(s=>$(s).addEventListener('input',()=>{if(mine)whatIf=true;renderEstimate()}));
+$('#eRec').addEventListener('change',()=>{if(!$('#eRec').value&&!mine)route()});
 ['#eEad','#eAp'].forEach(s=>$(s).addEventListener('change',()=>{if(mine)whatIf=true;renderEstimate()}));
 try{const sv=JSON.parse(localStorage.getItem('in485est')||'{}');for(const k of['eCat','eChg','eRec','ePd'])if(sv[k])$('#'+k).value=sv[k];for(const k of['eEad','eAp'])if(k in sv)$('#'+k).checked=!!sv[k]}catch(e){}
 ['#eCat','#eChg','#eRec','#ePd','#eEad','#eAp'].forEach(s=>$(s).addEventListener('change',()=>{try{localStorage.setItem('in485est',JSON.stringify({eCat:$('#eCat').value,eChg:$('#eChg').value,eRec:$('#eRec').value,ePd:$('#ePd').value,eEad:$('#eEad').checked,eAp:$('#eAp').checked}))}catch(e){}}));
@@ -858,7 +855,7 @@ const zip3=v=>String(v||'').replace(/\D/g,'').slice(0,3);const zipOk=v=>{const z
 function gate(c){if(c.fo==='OTHER')return'This site is only for the Indianapolis office. Cases from other offices would make the guesses wrong. Thank you for understanding!';if(!c.fo)return'Please choose which office has your case.';if(!zipOk($('#zip3').value))return'That ZIP is not in Indiana. Check it, or leave it empty.';if(!$('#attest').checked)return'Please tick the box that says your case is at the Indianapolis office.';return''}
 const LBL={bio:'They took my fingerprints',rfe_date:'They asked for more papers',rfe_resp:'They got my extra papers',active:'They are looking at my case',ead:'Work permit approved on',ap:'Travel permit approved on',notice:'They told me my interview date',interview:'The day of my interview',approved:'They said yes',card:'I got my green card'};
 function check(c){if(!c.receipt)return'Please add the day USCIS got your form (number 1).';const r=dn(c.receipt);for(const k of Object.keys(LBL))if(c[k]&&dn(c[k])<r)return`“${LBL[k]}” is before the day USCIS got your form. Please check it.`;for(const k of Object.keys(LBL))if(k!=='interview'&&c[k]&&dn(c[k])>TODAY+1)return`“${LBL[k]}” is a day that has not come yet. Only your interview can be later than today.`;if(c.rfe_resp&&c.rfe_date&&dn(c.rfe_resp)<dn(c.rfe_date))return'They got your extra papers before they asked for them? Please check those two dates.';if(c.card&&!c.approved)return'Please also add the day they said yes.';return''}
-let EDIT=null;try{EDIT=JSON.parse(localStorage.getItem('in485edit')||'null')}catch(e){}
+let saved=false;let EDIT=null;try{EDIT=JSON.parse(localStorage.getItem('in485edit')||'null')}catch(e){}
 const saveEdit=e=>{EDIT=e;try{e?localStorage.setItem('in485edit',JSON.stringify(e)):localStorage.removeItem('in485edit')}catch(x){}};
 const linkFor=e=>location.origin+location.pathname+'#edit='+e.id+'.'+e.token;
 function showLink(){if(!EDIT){$('#linkBox').hidden=true;return}$('#editLink').textContent=linkFor(EDIT);$('#linkBox').hidden=false;$('#delBtn').hidden=false;$('#saveBtn').textContent='Update my case'}
@@ -866,7 +863,7 @@ $('#caseForm').addEventListener('submit',async e=>{e.preventDefault();const c=re
 if($('#hp').value)return;if(!API.ok){$('#formStatus').textContent='Saving is not switched on yet. Please try again later.';return}
 $('#saveBtn').disabled=true;$('#formStatus').textContent='Saving…';
 try{if(EDIT){await API.rpc('update_case',{p_id:EDIT.id,p_token:EDIT.token,p:toDb(c)})}else{const r=await API.rpc('submit_case',{p:toDb(c)});const row=Array.isArray(r)?r[0]:r;saveEdit({id:row.case_id,token:row.edit_token})}
-mine=Object.assign({},c,{id:EDIT.id});whatIf=false;showLink();$('#formStatus').textContent='Saved. Thank you! See the top of this page.';await loadCases();syncEst();const ae=$('#addEst');if(ae.firstChild)ae.scrollIntoView({behavior:'smooth',block:'start'})}
+mine=Object.assign({},c,{id:EDIT.id});whatIf=false;saved=true;showLink();$('#formStatus').textContent='Saved. Thank you! See the top of this page.';await loadCases();syncEst();const ae=$('#addEst');if(ae.firstChild)ae.scrollIntoView({behavior:'smooth',block:'start'})}
 catch(x){$('#formStatus').textContent=x&&x.msg?x.msg:'Could not save right now. Please try again in a minute.'}
 $('#saveBtn').disabled=false});
 $('#delBtn').addEventListener('click',async()=>{if($('#delBtn').dataset.sure!=='1'){$('#delBtn').dataset.sure='1';$('#delBtn').textContent='Tap again to delete';return}
@@ -875,23 +872,25 @@ $('#copyBtn').addEventListener('click',async()=>{try{await navigator.clipboard.w
 
 /* ---------- Quick add ---------- */
 $('#qStep').addEventListener('change',()=>{const v=$('#qStep').value;$('#qDateL').hidden=!v;$('#qDateT').textContent=v==='notice'?'What day did they tell you?':'What day did that happen?'});
-function quickMode(){const has=!!EDIT;$('#quickForm').hidden=has;if(has)$('#fullBox').open=true}
+function quickMode(){const has=!!EDIT;$('#quickForm').hidden=has;$('#fullT').textContent=has?'Change my case or add dates':'I want to add every date'}
+$('#qChange').addEventListener('click',()=>{$('#qHave').hidden=true;$('#qRecL').hidden=false;$('#qRec').focus()});
+/* carry the date over so nobody types it twice */
+function carry(){const v=$('#eRec').value,d=dn(v),ok=!EDIT&&d!=null&&d<=TODAY;if(ok){$('#qRec').value=v;if(!$('#receipt').value)$('#receipt').value=v;$('#qHave span').textContent='USCIS got your form on '+ds(d)+'.'}$('#qHave').hidden=!ok;$('#qRecL').hidden=ok}
 $('#quickForm').addEventListener('submit',e=>{e.preventDefault();const st=$('#qStatus');const say=m=>{st.textContent=m;st.scrollIntoView({behavior:'smooth',block:'center'})};
-const rec=$('#qRec').value,z=$('#qZip').value.trim(),k=$('#qStep').value,d=$('#qDate').value;
+const rec=$('#qRec').value,k=$('#qStep').value,d=$('#qDate').value;
 if(!rec)return say('Please add the day USCIS got your form.');
-if(!zipOk(z))return say('That ZIP is not in Indiana. Check it, or leave it empty.');
 if(k&&!d)return say('Please add the day that happened.');
 if(!$('#qAttest').checked)return say('Please tick the box that says your case is at the Indianapolis office.');
-$('#caseForm').reset();$('#fo').value='IND_LIVE';$('#zip3').value=z;$('#cat').value='OTH';$('#receipt').value=rec;if(k)$('#'+k).value=d;
-$('#attest').checked=true;st.textContent='Saving…';$('#formStatus').textContent='';
+$('#caseForm').reset();$('#fo').value='IND_LIVE';$('#cat').value='OTH';$('#receipt').value=rec;if(k)$('#'+k).value=d;
+$('#attest').checked=true;st.textContent='Saving…';$('#formStatus').textContent='';saved=false;
 $('#caseForm').requestSubmit();
-const t=setInterval(()=>{const m=$('#formStatus').textContent;if(m&&m!=='Saving…'){clearInterval(t);if(/^Saved/.test(m)){st.textContent='';quickMode()}else{st.textContent=m}}},200)});
+const t=setInterval(()=>{const m=$('#formStatus').textContent;if(m&&!$('#saveBtn').disabled){clearInterval(t);if(saved){st.textContent='';quickMode()}else{st.textContent=m}}},200)});
 function rankOf(c){const rec=start(c);if(rec==null||dn(c.approved)!=null)return null;const me=c.id||(EDIT&&EDIT.id)||'';const w=CASES.filter(x=>!(me&&x.id===me)&&dn(x.approved)==null&&start(x)!=null);return{pos:w.filter(x=>start(x)<rec).length+1,total:w.length+1}}
 
 /* ---------- Routing ---------- */
 const VIEWS=['start','more','words','now','community','research','estimate','add','codes','help','about'];
-function route(){const em=location.hash.match(/^#edit=([0-9a-f-]{36})\.([0-9a-f]{32,64})$/);if(em){saveEdit({id:em[1],token:em[2]});history.replaceState(null,'',location.pathname+'#add');setTimeout(loadMine,0)}const h=location.hash.slice(1);const v=VIEWS.includes(h)?h:'start';for(const x of VIEWS)$('#v-'+x).hidden=x!==v;
-const tab=['now','community','research','codes','about','words'].includes(v)?'more':v;document.querySelectorAll('#tabs a').forEach(a=>a.getAttribute('href')==='#'+tab?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
+function route(){const em=location.hash.match(/^#edit=([0-9a-f-]{36})\.([0-9a-f]{32,64})$/);if(em){saveEdit({id:em[1],token:em[2]});history.replaceState(null,'',location.pathname+'#add');setTimeout(loadMine,0)}const h=location.hash.slice(1);let v=VIEWS.includes(h)?h:'start';if(v==='start'||v==='estimate')v=mine||$('#eRec').value?'estimate':'start';if(v==='add')carry();for(const x of VIEWS)$('#v-'+x).hidden=x!==v;$('#times').hidden=v!=='start'&&v!=='estimate';
+const tab=v==='estimate'?'start':['now','community','research','codes','about','words'].includes(v)?'more':v;document.querySelectorAll('#tabs a').forEach(a=>a.getAttribute('href')==='#'+tab?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
 requestAnimationFrame(()=>{drawQ();drawP();drawPd()})}
 addEventListener('hashchange',()=>{route();if(VIEWS.includes(location.hash.slice(1)))scrollTo(0,0)});route();CASES=compiled().slice();renderAll();quickMode();
 
@@ -906,8 +905,50 @@ async function loadCases(){if(!API.ok){$('#routeNote').textContent='We can\'t sh
 const timer=setTimeout(()=>{$('#routeNote').textContent='Newer cases are slow to load.'},10000);
 try{const rows=await req('cases_public?select=*&limit=5000',{method:'GET'});clearTimeout(timer);CASES=rows.map(fromDb).filter(c=>start(c)!=null).concat(compiled());renderAll()}
 catch(e){clearTimeout(timer);$('#routeNote').textContent='The newest cases did not load. Please try again later.'}}
-async function loadMine(){if(!EDIT||!API.ok)return;try{const r=await API.rpc('get_my_case',{p_id:EDIT.id,p_token:EDIT.token});const row=Array.isArray(r)?r[0]:r;if(row){mine=fromDb(row);mine.id=EDIT.id;fillForm(mine);showLink();renderMyProg();syncEst();quickMode()}else{saveEdit(null)}}catch(e){}}
+async function loadMine(){if(!EDIT||!API.ok)return;try{const r=await API.rpc('get_my_case',{p_id:EDIT.id,p_token:EDIT.token});const row=Array.isArray(r)?r[0]:r;if(row){mine=fromDb(row);mine.id=EDIT.id;fillForm(mine);showLink();renderMyProg();syncEst();quickMode();route()}else{saveEdit(null)}}catch(e){}}
 loadCases();loadMine();
+}
+</script>
+<script>
+/* ---------- Language ----------
+   Spanish lives in es.js as {English: Spanish}. Text is matched after small replacements: # = a number, @ = a date,
+   [A]…[/A] = the first inline tag, and so on. English text with no entry simply stays in English. */
+{
+let es=false;try{const q=new URLSearchParams(location.search).get('lang');if(q==='es'||q==='en')localStorage.setItem('in485lang',q);es=(q||localStorage.getItem('in485lang'))==='es'}catch(e){es=/[?&]lang=es/.test(location.search)}
+const btn=document.getElementById('langBtn');if(es){btn.textContent='English';btn.lang='en'}
+btn.addEventListener('click',()=>{const to=es?'en':'es';try{localStorage.setItem('in485lang',to)}catch(e){}const u=new URL(location.href);u.searchParams.set('lang',to);if(u.href===location.href)location.reload();else location.assign(u)});
+const M='Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec'.split(' '),ME='ene feb mar abr may jun jul ago sep oct nov dic'.split(' ');
+const ML='January February March April May June July August September October November December'.split(' '),MF='enero febrero marzo abril mayo junio julio agosto septiembre octubre noviembre diciembre'.split(' ');
+const mon=m=>M.includes(m)?ME[M.indexOf(m)]:MF[ML.indexOf(m)];
+const MR='(?:'+ML.join('|')+'|'+M.join('|')+')';
+const TOK=new RegExp(`(\\b${MR})–(${MR}) (\\d{2,4})\\b|(\\b${MR}) (\\d{1,2}), (\\d{4})\\b|(\\b${MR}) (\\d{4})\\b|(\\b${MR}) (\\d{1,2})\\b|\\d(?:[\\d,.]*\\d)?`,'g');
+const de=m=>ML.includes(m)&&m!=='May'?' de ':' ';
+const toks=s=>{const v=[];const k=s.replace(TOK,(t,a,b,c,d,e,f,g,h,i,j)=>{if(a)v.push(mon(a)+'–'+mon(b)+' '+c);else if(d)v.push(e+de(d)+mon(d)+de(d)+f);else if(g)v.push(mon(g)+de(g)+h);else if(i)v.push(j+de(i)+mon(i));else{v.push(t);return'#'}return'@'});return[k,v]};
+const norm=s=>s.replace(/\u2011/g,'-').replace(/\s+/g,' ').trim();
+const miss=window.__miss=new Set();
+function look(src){const s=norm(src);if(!/[A-Za-z]/.test(s))return null;const[k,v]=toks(s);let t=window.ES[k];
+if(t==null&&!k.includes('[')){ /* joined pieces: “X · Y”, and “Field” is before… */
+const j=s.split(/ ?· ?/),q=s.match(/^“(.+?)” (is .+)$/);
+if(j.length>1&&j.some(x=>x&&look(x)?.[1]!=null))return[k,j.map(x=>look(x)?.[1]??x).join(' · ')];
+if(q&&look(q[1])?.[1]&&look(q[2])?.[1])return[k,'“'+look(q[1])[1]+'” '+look(q[2])[1]]}
+if(t==null){if(k!==s&&!/[A-Za-z]/.test(k))t=k;else{return[k]}}
+let i=0;return[k,t.replace(/[#@](?:\{(\d)\})?/g,(m,n)=>v[n?n-1:i++]??m)]}
+const HARD='input,select,textarea,button,svg,details,summary,table,div,p,ul,ol,li,h1,h2,h3,label,form,dl,dt,dd,pre,[id]';
+const SKIP=/^(SCRIPT|STYLE|PRE|TEXTAREA|NOSCRIPT)$/;
+const ATTR=['placeholder','title','aria-label','data-l'];
+function tr(n){if(n.nodeType===3){const r=look(n.nodeValue);if(!r)return;if(r[1]==null){miss.add(r[0]);return}const m=n.nodeValue.match(/^(\s*)[^]*?(\s*)$/);n.nodeValue=m[1]+r[1]+m[2];return}
+if(n.nodeType!==1||SKIP.test(n.tagName)||n.id==='langBtn'||n.classList.contains('code'))return;
+for(const a of ATTR){const v=n.getAttribute(a);if(v){const r=look(v);if(r&&r[1]!=null)n.setAttribute(a,r[1]);else if(r&&a!=='title')miss.add(r[0])}}
+if(n.firstElementChild&&!n.querySelector(HARD)&&n.namespaceURI.endsWith('xhtml')&&[...n.childNodes].some(c=>c.nodeType===3&&c.nodeValue.trim())){
+const tags=[],st=[];const k=n.innerHTML.replace(/<(\/?)([a-z0-9]+)[^>]*>/g,(t,c,name)=>{if(c){const i=st.pop();tags[i][1]=t;return`[/\u0001${i}]`}tags.push([t,'']);const i=tags.length-1;if(name!=='br')st.push(i);return`[\u0001${i}]`});
+/* tag numbers must survive the number replacement, so they are letters while matching */
+const L=k.replace(/\u0001(\d+)/g,(m,i)=>'ABCDEFGHIJKLMNOP'[i]);const r=look(L);
+if(r&&r[1]!=null){n.innerHTML=r[1].replace(/\[(\/?)([A-P])\]/g,(m,c,l)=>tags['ABCDEFGHIJKLMNOP'.indexOf(l)][c?1:0]);return}
+if(r)miss.add(r[0])}
+for(const c of[...n.childNodes])tr(c)}
+if(es){const s=document.createElement('script');s.src='es.js';s.onload=()=>{document.documentElement.lang='es';if(window.ES['@title'])document.title=window.ES['@title'];
+const ob=new MutationObserver(rs=>{ob.disconnect();const seen=new Set();for(const x of rs)for(let a of x.addedNodes){if(a.nodeType===3||/^(B|A|SPAN|SMALL|BR)$/.test(a.tagName))a=x.target;if(a.isConnected&&!seen.has(a)){seen.add(a);tr(a)}}on()});
+const on=()=>ob.observe(document.body,{childList:true,subtree:true});tr(document.body);on()};document.head.append(s)}
 }
 </script>
 </body>
