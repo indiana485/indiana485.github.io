@@ -12,3 +12,6 @@ Supabase → Table Editor → `cases`: set `hidden = true` to hide spam. Rows st
 
 ## Data to refresh monthly
 Visa Bulletin (`VB`), USCIS processing time (24.5 mo), inquiry cutoff date (`INQ`), quarterly field office stats (`Q`).
+
+## Spanish
+`es.js` holds the Spanish text, keyed by the English sentence. Numbers and dates are filled in automatically (`#`, `@`). If you change an English sentence in `index.html`, change its line in `es.js` too, or it shows in English. `?lang=es` opens the site in Spanish.
